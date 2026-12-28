@@ -1,0 +1,5 @@
+Environment recorded 2026-12-29 (Asia/Shanghai)
+Caption        : Microsoft Windows 11 家庭版 中文版
+Version        : 10.0.26300
+OSArchitecture : 64 位
+g++.exe (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0

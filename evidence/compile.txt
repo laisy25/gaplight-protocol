@@ -1,0 +1,6 @@
+Command:
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I src tests/tests.cpp src/gaplight_core.cpp -o bin/gaplight_tests.exe
+
+Compiler: g++.exe (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0
+Exit code: 0
+Compiler diagnostics: none (0 errors, 0 warnings)
