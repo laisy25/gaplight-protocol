@@ -1,0 +1,14 @@
+Clean public clone check — 2026-12-29 (Asia/Shanghai)
+
+Source: https://github.com/laisy25/gaplight-protocol
+Verified commit: 7d4409f2a9d0b0e62e9612956d0066540fe5e4a9
+Clone command: git clone https://github.com/laisy25/gaplight-protocol.git <temp>
+Checks from the fresh clone, without modifying source:
+
+- SHA256SUMS verification: 13 files checked, 0 mismatches (manifest_bad=0)
+- bin/gaplight_tests.exe: RESULT: 16 passed, 0 failed, 16 total
+- Exit code: 0
+
+This proves the published prototype includes the executable test and that
+the checked-in binary runs on the authoring machine (Windows 11 x64). It does
+not claim Unreal Engine compilation or playtesting.
